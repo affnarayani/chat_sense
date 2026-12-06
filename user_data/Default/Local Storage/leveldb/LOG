@@ -1,3 +1,15 @@
-2026/12/06-03:57:07.808 b8a Reusing MANIFEST /home/runner/work/chat_sense/chat_sense/user_data/Default/Local Storage/leveldb/MANIFEST-000001
-2026/12/06-03:57:07.808 b8a Recovering log #29
-2026/12/06-03:57:07.809 b8a Reusing old log /home/runner/work/chat_sense/chat_sense/user_data/Default/Local Storage/leveldb/000029.log 
+2026/12/06-12:49:06.906 c98 Reusing MANIFEST /home/runner/work/chat_sense/chat_sense/user_data/Default/Local Storage/leveldb/MANIFEST-000001
+2026/12/06-12:49:06.907 c98 Recovering log #29
+2026/12/06-12:49:06.907 c98 Reusing old log /home/runner/work/chat_sense/chat_sense/user_data/Default/Local Storage/leveldb/000029.log 
+2026/12/06-12:50:06.909 c9e Level-0 table #33: started
+2026/12/06-12:50:06.911 c9e Level-0 table #33: 10892 bytes OK
+2026/12/06-12:50:06.912 c9e Delete type=0 #29
+2026/12/06-12:50:06.912 c9e Compacting 4@0 + 1@1 files
+2026/12/06-12:50:06.913 c9e Generated table #34@0: 32 keys, 1958 bytes
+2026/12/06-12:50:06.913 c9e Compacted 4@0 + 1@1 files => 1958 bytes
+2026/12/06-12:50:06.913 c9e compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/06-12:50:06.913 c9e Delete type=2 #27
+2026/12/06-12:50:06.913 c9e Delete type=2 #33
+2026/12/06-12:50:06.913 c9e Delete type=2 #24
+2026/12/06-12:50:06.913 c9e Delete type=2 #21
+2026/12/06-12:50:06.913 c9e Delete type=2 #30
